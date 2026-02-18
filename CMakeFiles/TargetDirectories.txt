@@ -1,0 +1,3 @@
+/Users/tobyheytman/Projects/CPP/CMakeFiles/quant_app.dir
+/Users/tobyheytman/Projects/CPP/CMakeFiles/edit_cache.dir
+/Users/tobyheytman/Projects/CPP/CMakeFiles/rebuild_cache.dir
